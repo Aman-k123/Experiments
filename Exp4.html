@@ -1,0 +1,230 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking Form</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        .form-container {
+            border: 2px solid #000;
+            padding: 30px 40px;
+            background-color: #fff;
+            width: 450px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 25px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            justify-content: flex-end;
+        }
+
+        .form-group label {
+            margin-right: 15px;
+            font-size: 16px;
+            white-space: nowrap;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="tel"],
+        .form-group input[type="date"],
+        .form-group select {
+            width: 200px;
+            padding: 4px 6px;
+            border: 1px solid #767676;
+            font-family: inherit;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        .form-group input[type="date"] {
+            text-transform: uppercase;
+        }
+
+        .special-requests {
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .special-requests label {
+            margin-right: 0;
+            margin-bottom: 8px;
+        }
+
+        .special-requests textarea {
+            width: 100%;
+            height: 80px;
+            border: 1px solid #767676;
+            font-family: inherit;
+            padding: 6px;
+            resize: both;
+            box-sizing: border-box;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .button-group button {
+            font-family: inherit;
+            font-size: 14px;
+            padding: 3px 12px;
+            border: 1px solid #767676;
+            background-color: #efefef;
+            cursor: pointer;
+        }
+
+        .button-group button:hover {
+            background-color: #875555;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Hotel Room Booking Form</h2>
+    
+    <form>
+        <div class="form-group">
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="full-name">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone">
+        </div>
+
+        <div class="form-group">
+            <label for="check-in">Check-in Date:</label>
+            <input type="date" id="check-in" name="check-in">
+        </div>
+
+        <div class="form-group">
+            <label for="check-out">Check-out Date:</label>
+            <input type="date" id="check-out" name="check-out">
+        </div>
+
+        <div class="form-group">
+            <label for="room-type">Room Type:</label>
+            <select id="room-type" name="room-type">
+                <option value="single">Single Room</option>
+                <option value="double">Double Room</option>
+                <option value="suite">Suite</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="guests">Number of Guests:</label>
+            <input type="text" id="guests" name="guests">
+        </div>
+
+        <div class="form-group special-requests">
+            <label for="requests">Special Requests:</label>
+            <textarea id="requests" name="requests"></textarea>
+        </div>
+
+        <div class="button-group">
+            <button type="submit">Book Now</button>
+            <button type="reset">Reset Form</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 4</title>
+</head>
+<body>
+    
+    <fieldset>
+        <center>
+            <h1>Hotel Room Booking Form</h1>
+            <label for="Name">Name :</label>
+            <input type="text" name="name" id="name" placeholder="Enter your Name" >
+
+            <br><br>
+
+            <label for="Email">Email :</label>
+            <input type="email" name="Email" id="Email" placeholder="Enter your Email">
+            
+            <br><br>
+            
+            <label for="phone">Phone :</label>
+            <input type="number" name="phone" id="phone" placeholder="Enter your Number">
+            
+            <br><br>
+            
+            <label for="checkin">Check-in Date :</label>
+            <input type="date" name="checkin" id="namecheckin">
+            
+
+            <br><br>
+            
+            <label for="checkout">Check-out Date :</label>
+            <input type="date" name="checkout" id="checkout">
+
+            <br><br>
+            
+            <label for="room">Room Type : </label>
+            <select name="room" id="room">
+                <option value="">Select Option</option>
+                <option value="Single">Single Room</option>
+                <option value="Double">Double Room</option>
+            </select>
+            
+            <br><br>
+            
+            <label for="guests">No. of Guests :</label>
+            <input type="number" name="guests" id="guests" placeholder="Enter number of Guests">
+
+            <br><br>
+
+            <label for="Req">Special Requests : </label>
+            <br>
+            <textarea cols="45" rows="4" name="Req" id="Req"></textarea>
+            
+
+            <br><br>
+
+            <button>Submit Now</button>
+            <button>Reset Form</button>
+        </center>
+    </fieldset>
+
+</body>
+</html>
